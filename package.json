@@ -2,14 +2,25 @@
   "name": "github-pixel-art",
   "version": "1.0.0",
   "description": "Interactive GitHub contribution calendar pixel art studio",
-  "main": "index.js",
+  "type": "commonjs",
   "scripts": {
     "test": "node --check calendar.js && node --check grid.js && node --check pattern.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "pixel-art",
+    "github-contributions",
+    "javascript",
+    "creative-coding"
+  ],
+  "author": "Rakshita Hooda",
   "license": "ISC",
-  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rakshitahooda/github-pixel-art.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rakshitahooda/github-pixel-art/issues"
+  },
   "dependencies": {
     "moment": "^2.31.0",
     "simple-git": "^4.0.2"
