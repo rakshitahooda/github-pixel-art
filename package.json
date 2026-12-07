@@ -13,16 +13,12 @@
     "creative-coding"
   ],
   "author": "Rakshita Hooda",
-  "license": "ISC",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/rakshitahooda/github-pixel-art.git"
   },
   "bugs": {
     "url": "https://github.com/rakshitahooda/github-pixel-art/issues"
-  },
-  "dependencies": {
-    "moment": "^2.31.0",
-    "simple-git": "^4.0.2"
   }
 }

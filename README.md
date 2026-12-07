@@ -76,3 +76,7 @@ node pattern.js
 
 Preview only. No GitHub commits are created, no network calls are made,
 and no account or token is needed.
+
+## License
+
+This project is released under the MIT License. See [LICENSE](LICENSE) for details.
