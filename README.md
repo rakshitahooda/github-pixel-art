@@ -1,5 +1,7 @@
 # GitHub Pixel Art Studio
 
+[![Checks](https://github.com/rakshitahooda/github-pixel-art/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/rakshitahooda/github-pixel-art/actions/workflows/checks.yml)
+
 An interactive studio that previews pixel art on a 52 week by 7 day
 contribution calendar grid.
 
@@ -52,7 +54,8 @@ All three print a preview only and create no commits.
 
 Running the page or the console scripts does not require installing
 dependencies. The `node_modules` folder is generated locally and is
-not part of this repository.
+not part of this repository. The three console scripts are standalone
+previews; `index.html` does not import them.
 
 ## Checks
 
