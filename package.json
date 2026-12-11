@@ -4,7 +4,7 @@
   "description": "Interactive GitHub contribution calendar pixel art studio",
   "type": "commonjs",
   "scripts": {
-    "test": "node --check calendar.js && node --check grid.js && node --check pattern.js"
+    "test": "node --check calendar.js && node --check grid.js && node --check pattern.js && node calendar.js > /dev/null && node grid.js > /dev/null && node pattern.js > /dev/null"
   },
   "keywords": [
     "pixel-art",

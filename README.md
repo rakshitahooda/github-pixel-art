@@ -60,7 +60,8 @@ previews; `index.html` does not import them.
 ## Checks
 
 No test suite is included. `npm test` syntax checks the three
-console scripts:
+console scripts and then runs each one to confirm it prints its
+preview without errors:
 
 ```sh
 npm test
