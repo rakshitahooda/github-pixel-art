@@ -45,6 +45,22 @@ node pattern.js
 
 All three print a preview only and create no commits.
 
+### Example terminal output
+
+Running `node pattern.js` prints:
+
+```text
+My Pixel Art
+
+⬛🟪🟪⬛⬛🟪🟪⬛
+🟪🟪🟪🟪🟪🟪🟪🟪
+🟪🟪🟪🟪🟪🟪🟪🟪
+⬛🟪🟪🟪🟪🟪🟪⬛
+⬛⬛🟪🟪🟪🟪⬛⬛
+⬛⬛⬛🟪🟪⬛⬛⬛
+⬛⬛⬛⬛⬛⬛⬛⬛
+```
+
 ## Files
 
 - `index.html` - the browser studio. All styles and script are inline.
