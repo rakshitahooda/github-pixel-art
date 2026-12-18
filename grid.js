@@ -1,15 +1,12 @@
+const { HEART: heart, validatePattern, renderPattern } = require("./patterns");
+
 const WEEKS = 52;
 const DAYS = 7;
 
-const heart = [
-  "01100110",
-  "11111111",
-  "11111111",
-  "01111110",
-  "00111100",
-  "00011000",
-  "00000000"
-];
+validatePattern(heart);
+if (heart.length !== DAYS) {
+  throw new Error(`heart pattern must have exactly ${DAYS} rows`);
+}
 
 const canvas = Array.from(
   { length: DAYS },
@@ -26,13 +23,7 @@ for (let day = 0; day < DAYS; day++) {
 
 console.log("\n52-WEEK PIXEL ART PREVIEW\n");
 
-for (let day = 0; day < DAYS; day++) {
-  console.log(
-    canvas[day]
-      .map(value => value ? "🟪" : "⬛")
-      .join("")
-  );
-}
+console.log(renderPattern(canvas.map(row => row.join(""))));
 
 console.log("\n52 weeks x 7 days");
 console.log("Preview only: no commits were created.");
