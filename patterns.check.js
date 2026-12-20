@@ -24,4 +24,10 @@ for (const pattern of invalid) {
   assert.throws(() => renderPattern(pattern), /pattern/);
 }
 
+const fs = require("node:fs");
+const path = require("node:path");
+const page = fs.readFileSync(path.join(__dirname, "index.html"), "utf8");
+assert.ok(page.includes('setAttribute("aria-pressed", "false")'));
+assert.equal(page.split("aria-pressed").length - 1 >= 3, true);
+
 console.log("patterns check passed");

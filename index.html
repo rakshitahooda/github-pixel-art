@@ -105,9 +105,10 @@
           cell.type = "button";
           cell.setAttribute("aria-label",
             `Week ${week + 1}, day ${day + 1}`);
+          cell.setAttribute("aria-pressed", "false");
 
           cell.addEventListener("click", () => {
-            cell.classList.toggle("filled");
+            cell.setAttribute("aria-pressed", String(cell.classList.toggle("filled")));
           });
 
           column.appendChild(cell);
@@ -163,6 +164,7 @@
         }
 
         cell.classList.toggle("filled", filled);
+        cell.setAttribute("aria-pressed", String(filled));
       }
 
       status.textContent =
@@ -174,6 +176,7 @@
     document.getElementById("clear").addEventListener("click", () => {
       calendar.querySelectorAll(".day").forEach(cell => {
         cell.classList.remove("filled");
+        cell.setAttribute("aria-pressed", "false");
       });
       status.textContent = "Grid cleared · Click squares to draw";
     });
