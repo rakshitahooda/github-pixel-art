@@ -30,5 +30,6 @@ const page = fs.readFileSync(path.join(__dirname, "index.html"), "utf8");
 assert.ok(page.includes('setAttribute("aria-pressed", "false")'));
 assert.equal(page.split("aria-pressed").length - 1 >= 3, true);
 assert.ok(page.includes('role="grid" aria-label="52-week contribution calendar preview"'));
+assert.ok(page.includes('id="status" class="hint" aria-live="polite"'));
 
 console.log("patterns check passed");
