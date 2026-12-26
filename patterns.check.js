@@ -31,5 +31,8 @@ assert.ok(page.includes('setAttribute("aria-pressed", "false")'));
 assert.equal(page.split("aria-pressed").length - 1 >= 3, true);
 assert.ok(page.includes('role="grid" aria-label="52-week contribution calendar preview"'));
 assert.ok(page.includes('id="status" class="hint" aria-live="polite"'));
+assert.ok(page.includes("function filledCount()"));
+assert.ok(page.includes("filled cells"));
+assert.ok(page.includes("0 filled cells"));
 
 console.log("patterns check passed");

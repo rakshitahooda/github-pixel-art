@@ -90,6 +90,10 @@
     const WEEKS = 52;
     const DAYS = 7;
 
+    function filledCount() {
+      return calendar.querySelectorAll(".day.filled").length;
+    }
+
     function drawCalendar() {
       calendar.innerHTML = "";
 
@@ -109,6 +113,7 @@
 
           cell.addEventListener("click", () => {
             cell.setAttribute("aria-pressed", String(cell.classList.toggle("filled")));
+            status.textContent = `${filledCount()} filled cells`;
           });
 
           column.appendChild(cell);
@@ -168,7 +173,7 @@
       }
 
       status.textContent =
-        `${WEEKS} weeks · ${DAYS} days · ${selected} preview`;
+        `${WEEKS} weeks · ${DAYS} days · ${selected} preview · ${filledCount()} filled cells`;
     }
 
     document.getElementById("draw").addEventListener("click", drawCalendar);
@@ -178,7 +183,7 @@
         cell.classList.remove("filled");
         cell.setAttribute("aria-pressed", "false");
       });
-      status.textContent = "Grid cleared · Click squares to draw";
+      status.textContent = "Grid cleared · 0 filled cells · Click squares to draw";
     });
 
     drawCalendar();
