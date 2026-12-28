@@ -34,5 +34,6 @@ assert.ok(page.includes('id="status" class="hint" aria-live="polite"'));
 assert.ok(page.includes("function filledCount()"));
 assert.ok(page.includes("filled cells"));
 assert.ok(page.includes("0 filled cells"));
+assert.ok(page.includes('design.addEventListener("change", drawCalendar)'));
 
 console.log("patterns check passed");
