@@ -35,5 +35,8 @@ assert.ok(page.includes("function filledCount()"));
 assert.ok(page.includes("filled cells"));
 assert.ok(page.includes("0 filled cells"));
 assert.ok(page.includes('design.addEventListener("change", drawCalendar)'));
+assert.ok(page.includes('button:focus-visible'));
+assert.ok(page.includes('.day:focus-visible'));
+assert.ok(page.includes('outline: 2px solid #c4a1ff;'));
 
 console.log("patterns check passed");
