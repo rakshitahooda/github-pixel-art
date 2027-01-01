@@ -38,5 +38,13 @@ assert.ok(page.includes('design.addEventListener("change", drawCalendar)'));
 assert.ok(page.includes('button:focus-visible'));
 assert.ok(page.includes('.day:focus-visible'));
 assert.ok(page.includes('outline: 2px solid #c4a1ff;'));
+assert.ok(page.includes("cell.dataset.week = String(week)"));
+assert.ok(page.includes("cell.dataset.day = String(day)"));
+assert.ok(page.includes('calendar.addEventListener("keydown"'));
+assert.ok(page.includes("ArrowRight: [1, 0]"));
+assert.ok(page.includes("ArrowLeft: [-1, 0]"));
+assert.ok(page.includes("ArrowDown: [0, 1]"));
+assert.ok(page.includes("ArrowUp: [0, -1]"));
+assert.ok(page.includes("target.focus()"));
 
 console.log("patterns check passed");

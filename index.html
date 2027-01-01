@@ -120,6 +120,8 @@
           cell.setAttribute("aria-label",
             `Week ${week + 1}, day ${day + 1}`);
           cell.setAttribute("aria-pressed", "false");
+          cell.dataset.week = String(week);
+          cell.dataset.day = String(day);
 
           cell.addEventListener("click", () => {
             cell.setAttribute("aria-pressed", String(cell.classList.toggle("filled")));
@@ -185,6 +187,34 @@
       status.textContent =
         `${WEEKS} weeks · ${DAYS} days · ${selected} preview · ${filledCount()} filled cells`;
     }
+
+    calendar.addEventListener("keydown", (event) => {
+      const moves = {
+        ArrowRight: [1, 0],
+        ArrowLeft: [-1, 0],
+        ArrowDown: [0, 1],
+        ArrowUp: [0, -1]
+      };
+      const move = moves[event.key];
+      const current = document.activeElement;
+      if (!move || !current || !current.classList.contains("day")) {
+        return;
+      }
+      const week = Number(current.dataset.week);
+      const day = Number(current.dataset.day);
+      if (!Number.isInteger(week) || !Number.isInteger(day)) {
+        return;
+      }
+      const nextWeek = Math.min(WEEKS - 1, Math.max(0, week + move[0]));
+      const nextDay = Math.min(DAYS - 1, Math.max(0, day + move[1]));
+      const target = calendar.querySelector(
+        `.day[data-week="${nextWeek}"][data-day="${nextDay}"]`
+      );
+      if (target) {
+        event.preventDefault();
+        target.focus();
+      }
+    });
 
     document.getElementById("draw").addEventListener("click", drawCalendar);
     design.addEventListener("change", drawCalendar);
